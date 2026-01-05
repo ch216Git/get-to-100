@@ -1,0 +1,28 @@
+User1:w Steps:1 Win:false
+User2:wh Steps:1 Win:true
+Date:2025-07-18 04:17:30
+----------------------------------------------
+User1:w Steps:10 Win:false
+User2:w Steps:10 Win:true
+Date:2025-07-18 04:18:52
+----------------------------------------------
+User1:חני Steps:6 Win:false
+User2:חני Steps:6 Win:true
+Date:2025-07-18 04:28:10
+----------------------------------------------
+User1:חני Steps:15 Win:true
+User2:חני Steps:14 Win:false
+Date:2025-07-18 04:37:08
+----------------------------------------------
+User1:חני Steps:3 Win:false
+User2:חני Steps:3 Win:true
+Date:2025-07-18 17:07:03
+----------------------------------------------
+User1:w Steps:22 Win:true
+User2:w Steps:21 Win:false
+Date:2025-07-18 17:12:48
+----------------------------------------------
+User1:חני Steps:23 Win:false
+User2:תמר Steps:23 Win:true
+Date:2025-07-19 22:37:17
+----------------------------------------------
